@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry's Cafe & Tea Room</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cafeGold: '#D4AF37',
+                        cafeCream: '#F5F5DC',
+                        cafeBlack: '#1A1A1A',
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-cafeCream font-sans">
+    <!-- Navigation Component -->
+    <script src="components/navigation.js"></script>
+    <custom-navigation></custom-navigation>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen max-h-[800px] overflow-hidden">
+        <div class="absolute inset-0 bg-black/30 z-10"></div>
+        <img src="http://static.photos/restaurant/1200x630/42" alt="Cafe interior" class="w-full h-full object-cover">
+        <div class="absolute inset-0 flex items-center justify-center text-center z-20 px-4">
+            <div class="max-w-4xl">
+                <h1 class="text-5xl md:text-7xl font-serif font-bold text-white mb-6 animate-fadeIn">Welcome to Harry's Cafe & Tea Room</h1>
+                <p class="text-xl md:text-2xl text-white mb-8 animate-fadeIn delay-100">Freshly brewed coffee, homemade dishes & warm hospitality.</p>
+                <div class="flex gap-4 justify-center animate-fadeIn delay-200">
+                    <a href="#menu" class="bg-cafeGold hover:bg-cafeGold/90 text-cafeBlack px-8 py-3 rounded-full font-medium transition-all transform hover:scale-105">View Menu</a>
+                    <a href="#contact" class="bg-transparent border-2 border-white hover:bg-white/10 text-white px-8 py-3 rounded-full font-medium transition-all transform hover:scale-105">Visit Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 px-4 md:px-0">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center animate-fadeUp">
+            <div class="rounded-2xl overflow-hidden shadow-xl">
+                <img src="http://static.photos/food/1024x576/12" alt="Cafe about" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-cafeBlack mb-6">Our Story</h2>
+                <p class="text-lg text-cafeBlack/80 mb-6">A family-run cafe known for homemade meals, freshly brewed tea, and a warm ambience.</p>
+                <p class="text-lg text-cafeBlack/80 mb-8">Established in 1985, we've been serving the community with love and passion. Every dish tells a story of tradition and innovation.</p>
+                <a href="#" class="inline-flex items-center text-cafeGold font-medium">
+                    Learn more about us
+                    <i data-feather="arrow-right" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 bg-cafeBlack text-white px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold mb-4">Our Menu</h2>
+                <p class="text-lg text-white/80 max-w-2xl mx-auto">Carefully crafted with premium ingredients and served with passion.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Breakfast -->
+                <div class="bg-cafeBlack border border-cafeGold/20 rounded-2xl p-6 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-serif font-bold text-cafeGold">Breakfast</h3>
+                        <i data-feather="sun" class="text-cafeGold w-6 h-6"></i>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Full English Breakfast</span>
+                                <span class="font-medium">£12.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Eggs, bacon, sausage, beans, mushrooms, toast</p>
+                        </li>
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Avocado Toast</span>
+                                <span class="font-medium">£8.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Sourdough, smashed avocado, poached eggs</p>
+                        </li>
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Pancake Stack</span>
+                                <span class="font-medium">£7.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Fluffy pancakes, maple syrup, berries</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Lunch -->
+                <div class="bg-cafeBlack border border-cafeGold/20 rounded-2xl p-6 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-serif font-bold text-cafeGold">Lunch</h3>
+                        <i data-feather="clock" class="text-cafeGold w-6 h-6"></i>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Club Sandwich</span>
+                                <span class="font-medium">£10.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Chicken, bacon, lettuce, tomato, mayo</p>
+                        </li>
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Beef Burger</span>
+                                <span class="font-medium">£12.00</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Angus beef, cheddar, lettuce, special sauce</p>
+                        </li>
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Caesar Salad</span>
+                                <span class="font-medium">£9.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Romaine, parmesan, croutons, dressing</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Tea & Beverages -->
+                <div class="bg-cafeBlack border border-cafeGold/20 rounded-2xl p-6 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-serif font-bold text-cafeGold">Tea & Beverages</h3>
+                        <i data-feather="coffee" class="text-cafeGold w-6 h-6"></i>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>English Breakfast Tea</span>
+                                <span class="font-medium">£3.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Traditional black tea blend</p>
+                        </li>
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Espresso</span>
+                                <span class="font-medium">£2.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Single shot of premium coffee</p>
+                        </li>
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Fresh Orange Juice</span>
+                                <span class="font-medium">£4.00</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Freshly squeezed oranges</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Desserts -->
+                <div class="bg-cafeBlack border border-cafeGold/20 rounded-2xl p-6 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-serif font-bold text-cafeGold">Desserts</h3>
+                        <i data-feather="heart" class="text-cafeGold w-6 h-6"></i>
+                    </div>
+                    <ul class="space-y-4">
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Chocolate Fondant</span>
+                                <span class="font-medium">£6.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Warm chocolate cake with molten center</p>
+                        </li>
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Cheesecake</span>
+                                <span class="font-medium">£5.50</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">New York style with berry compote</p>
+                        </li>
+                        <li class="border-b border-cafeGold/10 pb-3">
+                            <div class="flex justify-between">
+                                <span>Apple Crumble</span>
+                                <span class="font-medium">£5.00</span>
+                            </div>
+                            <p class="text-sm text-white/60 mt-1">Traditional with vanilla ice cream</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-cafeBlack mb-4">Gallery</h2>
+                <p class="text-lg text-cafeBlack/60 max-w-2xl mx-auto">A glimpse into our warm and inviting atmosphere</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="rounded-xl overflow-hidden aspect-square">
+                    <img src="http://static.photos/food/640x360/1" alt="Cafe interior" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="rounded-xl overflow-hidden aspect-square">
+                    <img src="http://static.photos/food/640x360/2" alt="Coffee cup" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="rounded-xl overflow-hidden aspect-square">
+                    <img src="http://static.photos/food/640x360/3" alt="Desserts" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="rounded-xl overflow-hidden aspect-square">
+                    <img src="http://static.photos/food/640x360/4" alt="Breakfast" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="rounded-xl overflow-hidden aspect-square">
+                    <img src="http://static.photos/food/640x360/5" alt="Tea selection" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="rounded-xl overflow-hidden aspect-square">
+                    <img src="http://static.photos/food/640x360/6" alt="Cafe exterior" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-20 bg-cafeCream px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-cafeBlack mb-4">Customer Reviews</h2>
+                <p class="text-lg text-cafeBlack/60 max-w-2xl mx-auto">What our valued customers say about us</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg animate-fadeUp">
+                    <div class="flex items-center mb-4">
+                        <div class="flex mr-4">
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                        </div>
+                        <span class="text-sm text-cafeBlack/60">2 weeks ago</span>
+                    </div>
+                    <p class="text-lg text-cafeBlack mb-6">"The best cafe in town! The atmosphere is so cozy and the food is always fresh and delicious. Their tea selection is exceptional."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-cafeBlack/10 mr-4 overflow-hidden">
+                            <img src="http://static.photos/people/200x200/1" alt="Sarah J." class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Sarah J.</h4>
+                            <p class="text-sm text-cafeBlack/60">Local Guide</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg animate-fadeUp delay-100">
+                    <div class="flex items-center mb-4">
+                        <div class="flex mr-4">
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                            <i data-feather="star" class="text-cafeGold w-5 h-5 fill-cafeGold"></i>
+                        </div>
+                        <span class="text-sm text-cafeBlack/60">1 month ago</span>
+                    </div>
+                    <p class="text-lg text-cafeBlack mb-6">"I come here every Sunday for brunch. The pancakes are to die for and the staff are so friendly. Highly recommend the avocado toast!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-cafeBlack/10 mr-4 overflow-hidden">
+                            <img src="http://static.photos/people/200x200/2" alt="Michael T." class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Michael T.</h4>
+                            <p class="text-sm text-cafeBlack/60">Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="bg-cafeGold hover:bg-cafeGold/90 text-cafeBlack px-8 py-3 rounded-full font-medium transition-all transform hover:scale-105">Show More Reviews</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-cafeBlack text-white px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold mb-4">Visit Us</h2>
+                <p class="text-lg text-white/60 max-w-2xl mx-auto">We'd love to welcome you to our cafe</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-cafeGold mb-6">Contact Information</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i data-feather="map-pin" class="text-cafeGold w-5 h-5 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-medium mb-1">Address</h4>
+                                <p class="text-white/80">123 Royal Avenue, London, UK</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i data-feather="clock" class="text-cafeGold w-5 h-5 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-medium mb-1">Opening Hours</h4>
+                                <p class="text-white/80">Monday - Friday: 8:00 AM - 6:00 PM</p>
+                                <p class="text-white/80">Saturday - Sunday: 9:00 AM - 5:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i data-feather="phone" class="text-cafeGold w-5 h-5 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-medium mb-1">Phone</h4>
+                                <p class="text-white/80">+44 20 1234 5678</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i data-feather="mail" class="text-cafeGold w-5 h-5 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-medium mb-1">Email</h4>
+                                <p class="text-white/80">hello@harryscafe.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-cafeGold mb-6">Get In Touch</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-1">Name</label>
+                            <input type="text" id="name" class="w-full bg-cafeBlack/50 border border-cafeGold/20 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cafeGold focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-1">Email</label>
+                            <input type="email" id="email" class="w-full bg-cafeBlack/50 border border-cafeGold/20 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cafeGold focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-1">Message</label>
+                            <textarea id="message" rows="4" class="w-full bg-cafeBlack/50 border border-cafeGold/20 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cafeGold focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="bg-cafeGold hover:bg-cafeGold/90 text-cafeBlack px-8 py-3 rounded-full font-medium transition-all">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="mt-16 rounded-2xl overflow-hidden shadow-xl">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.540423056347!2d-0.1277586840555548!3d51.507350979604424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604ce3941eb1f%3A0x1a5342fdf089c627!2sTrafalgar%20Square%2C%20London!5e0!3m2!1sen!2suk!4v1629828413371!5m2!1sen!2suk" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Component -->
+    <script src="components/footer.js"></script>
+    <custom-footer></custom-footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
